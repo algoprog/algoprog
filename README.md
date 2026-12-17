@@ -28,10 +28,10 @@ I'm a PhD student in Information Retrieval at [University of Massachusetts Amher
 ### 💻 Latest Projects
 <!-- Project:START -->
 - :octocat: [**Hydor**][hydor]: The everything app for AI agents: Claude Code, Codex or any model with unified memory
+- :octocat: [**grayling**][grayling]: The world's most accurate, fast word autocompletion for all your apps
 - :octocat: [**InteRank**][interank]: Reasoning-intensive document ranking with Small Language Models
 - :octocat: [**ICAT**][icat]: Evaluation framework for topic coverage and factuality in LLMs
 - :octocat: [**Faspect**][faspect]: A library with various model implementations for open domain query facet extraction and generation
-- :octocat: [**grayling**][grayling]: The world's most accurate, fast word autocompletion for all your apps
 
 
 <!-- Project:END -->
