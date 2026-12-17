@@ -31,7 +31,7 @@ I'm a PhD student in Information Retrieval at [University of Massachusetts Amher
 - :octocat: [**InteRank**][interank]: Reasoning-intensive document ranking with Small Language Models
 - :octocat: [**ICAT**][icat]: Evaluation framework for topic coverage and factuality in LLMs
 - :octocat: [**Faspect**][faspect]: A library with various model implementations for open domain query facet extraction and generation
-- :octocat: [**Quin**][quin]: A framework for large-scale fact-checking and question answering
+- :octocat: [**grayling**][grayling]: The world's most accurate, fast word autocompletion for all your apps
 
 
 <!-- Project:END -->
@@ -47,7 +47,7 @@ I'm a PhD student in Information Retrieval at [University of Massachusetts Amher
 [NAACL2021]: https://aclanthology.org/2021.naacl-demos.10/
 [ICTAI2020]: https://ieeexplore.ieee.org/document/9288228
 [icat]: https://github.com/algoprog/ICAT
-[quin]: https://github.com/algoprog/Quin
+[grayling]: https://github.com/algoprog/grayling
 [faspect]: https://github.com/algoprog/Faspect
 [interank]: https://github.com/algoprog/InteRank
 [hydor]: https://github.com/algoprog/hydor
